@@ -59,5 +59,5 @@ function runAllSheets(sheetNames) {
 }
 
 function TEST() {
-    removeBlankRows("Copy of Outputs");
+    removeBlankRows("");
 }
